@@ -1,4 +1,4 @@
-Easy fixes for most problems. If you still have any more problems with Better Robotop, start a issue, you might have just found a bug. Anyway, to the fixes
+Easy fixes for most problems(This even works with commands that aren't related to Better Robotop). If you still have any more problems with Better Robotop, start a issue, you might have just found a bug. Anyway, to the fixes
 
 ### 1) Bracket Alignment
 
