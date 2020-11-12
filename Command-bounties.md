@@ -14,11 +14,11 @@ A list of commands that currently aren't on the main list of commands that we're
     - [ ] Something similar to [`selfie.js`](https://github.com/Trigam04/AxleBot/blob/master/commands/selfie.js) by [@Trigam04](https://github.com/Trigam04/)
     - [ ] Something similar to [`card.js`](https://github.com/Trigam04/AxleBot/blob/master/commands/card.js) by [@Trigam04](https://github.com/Trigam04/)
 - [ ] Some classic command remakes and remasters
-    - [ ] A Remake of `r!percent`
-    - [ ] A Remake of `r!dunsparce`
+    - [ ] A Remaster of `r!percent`
+    - [ ] A Remaster of `r!dunsparce`
     - [ ] A Remake of `r!garfield`
-    - [ ] A Remake of `r!penguin`
+    - [ ] A Remaster of `r!penguin`
     - [ ] A Remake of `r!neck`
-    - [ ] A Remake of `r!quote`
-    - [ ] A Remake of `r!rate`
-    - [ ] A Remake of `r!8ball`
+    - [ ] A Remaster of `r!quote`
+    - [ ] A Remaster of `r!rate`
+    - [ ] A Remaster of `r!8ball`
