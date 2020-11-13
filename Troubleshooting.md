@@ -24,8 +24,12 @@ It's a basic mistake that even the best of us make. `{args}` is the backbone of 
 
 ### 5) Embeds and variables
 
-Embeds and variables don't work together. In fact, embeds and most things don't work together. If none of the things above apply to you and you have an embed in your command, the embed is most likely the issue and you have to remove it... sorry.
+Embeds and variables don't work together. In fact, embeds and most things don't work together. Embeds are always executed first when the command is triggered so like spoilers, it cause some really weird behaviour. If none of the things above apply to you and you have an embed in your command, the embed is most likely the issue and you have to remove it... sorry.
 
-### 6) Something else entirely
+### 6) Dynamic Responses in the "Post Image" section
+
+What it says on the tin. The Post Image section of custom commands doesn't accept Dynamic Responses so you can't use them there. This is less of an issue and probably just an oversight but it's still helpful either way...
+
+### 7) Something else entirely
 
 I'm not omniscient. I don't know every possible problem that could happen when using custom commands. If you have tried all this and your command still isn't working, open a new issue and tell us what's wrong(or for a faster response, use the [Official Robotop Discord Server](https://discord.gg/qjCfDqbQ3Z))
