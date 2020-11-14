@@ -30,6 +30,10 @@ Embeds and variables don't work together. In fact, embeds and most things don't 
 
 What it says on the tin. The Post Image section of custom commands doesn't accept Dynamic Responses so you can't use them there. This is less of an issue and probably just an oversight but it's still helpful either way...
 
-### 7) Something else entirely
+### 7) Don't use the [Canary](https://github.com/toxicscientist/Better-Robotop/tree/Canary) version
+
+This doesn't need to be too long but if you're using the Canary version, expect bugs. Just make an issue and wait until the command reaches a stable version
+
+### 8) Something else entirely
 
 I'm not omniscient. I don't know every possible problem that could happen when using custom commands. If you have tried all this and your command still isn't working, open a new issue and tell us what's wrong(or for a faster response, use the [Official Robotop Discord Server](https://discord.gg/qjCfDqbQ3Z))
