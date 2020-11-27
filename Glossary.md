@@ -28,6 +28,13 @@ _Describes a way to store data using roles. Allows you to store 1 bit of binary 
 
 _A system to prevent others from using a certain command. A version of it made by IxNoah can be found [here](https://github.com/toxicscientist/Better-Robotop/blob/master/tools/Specific%20User%20Permissions.yaml)_
 ***
+**Yoink**
+
+_To steal(or permanently take with permission) an item of interest_
+
+> **Example**: _Can I yoink your custom command?_
+
+***
 **{Args}**
 
 _The arguments that are put into a command. Entails anything put after the command._
