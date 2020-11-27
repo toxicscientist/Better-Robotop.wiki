@@ -1,17 +1,10 @@
 ### For Beginners:
-
-[[Glossary]]
-
-[[Troubleshooting]]
-
-***
-
-### For Intermediate users
-
-_There's nothing here yet but don't lose hope. There will be some day_
-
-***
-
+- [[Glossary]]
+- [[Troubleshooting]]
 ### For Advanced users
-
-[[Command bounties]]
+- [[Command bounties]]
+## Contributing
+### For Main Project Contributors
+- [[Bug Logger]]
+### For Wiki Contributors
+_There's nothing here yet but don't lose hope. There will be some day_
