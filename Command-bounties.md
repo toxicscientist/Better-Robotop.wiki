@@ -14,3 +14,6 @@ A list of commands that currently aren't on the main list of commands that we're
     - [ ] Something similar to [`selfie.js`](https://github.com/Trigam04/AxleBot/blob/master/commands/selfie.js) by [@Trigam04](https://github.com/Trigam04/)
     - [ ] Something similar to [`card.js`](https://github.com/Trigam04/AxleBot/blob/master/commands/card.js) by [@Trigam04](https://github.com/Trigam04/)
 - [ ] Some classic command remakes and remasters
+    - [ ] A Remake of `r!garfield`
+    - [ ] A Remaster of `r!penguin`
+    - [ ] A Remake of `r!neck`
