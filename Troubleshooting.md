@@ -32,8 +32,12 @@ What it says on the tin. The Post Image section of custom commands doesn't accep
 
 ### 7) Don't use the [Canary](https://github.com/toxicscientist/Better-Robotop/tree/Canary) version
 
-This doesn't need to be too long but if you're using the Canary version, expect bugs. Just make an issue and wait until the command reaches a stable version
+This doesn't need to be too long but if you're using the Canary version, expect bugs. Just make an issue and wait until the command reaches a stable version.
 
-### 8) Something else entirely
+### 8) Make sure your variable isn't already a Dynamic Response
+
+If you have a variable named `{rng}` or `{username}` then you have to write it out as `{var|username}` otherwise Robotop will treat it as if you are actually looking for someone's username.
+
+### 9) Something else entirely
 
 I'm not omniscient. I don't know every possible problem that could happen when using custom commands. If you have tried all this and your command still isn't working, open a new issue and tell us what's wrong(or for a faster response, use the [Official Robotop Discord Server](https://discord.gg/qjCfDqbQ3Z))
