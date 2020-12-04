@@ -1,0 +1,1 @@
+Need more help? Check out our personal [Better Robotop Support Discord Server](https://discord.gg/4Cegt9yzru)!
