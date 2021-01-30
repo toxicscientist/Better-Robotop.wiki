@@ -3,7 +3,7 @@ Robotop is a pretty simple bot however there is some terminology that may not be
 For anyone who wants to add any words the syntax is:
 
 ```md
-**Word**
+**Word**(Part of speech)
 
 _Meaning_
 
@@ -12,23 +12,51 @@ _Meaning_
 
 
 ***
-**Dynamic Responses**
+
+**Blind**(v.)
+
+_A "blind" command is one that parses all data thrown at it without filtering it_
+
+***
+
+**Construct**(n.)
+
+_A part of a command that is separate from the rest but returns a value that is used by the main command_
+
+> **Example**: _You can use the [URL Spacer](https://github.com/toxicscientist/Better-Robotop/blob/master/tools/URL%20Spacer) construct in the [tools](https://github.com/toxicscientist/Better-Robotop/tree/master/tools) folder_
+
+***
+**Dynamic Responses**(n.)
 
 _A way to make custom commands return different things using variables encased with curly brackets_
 ***
-**Error 002**
+**Error 002**(n.)
 
 _A "Not An Number" error. Coined by Nerdopedia in the [r!math remastered](https://github.com/toxicscientist/Better-Robotop/blob/master/commands/math-remastered.yaml) custom command_
 ***
-**Role Data Storage**
+**Role Data Storage**(n.)
 
 _Describes a way to store data using roles. Allows you to store 1 bit of binary data by giving the user a high role. This role can then later be read by Robotop allowing for data storage._
 ***
-**Specific User Permissions**
+
+**Silent error**(n.)
+
+_An error that isn't caught by the command's filters and thus passes into the response without being noticed_
+
+***
+
+**Snub**(n.)
+
+_A piece of code that does not contribute to the response in any way, including comments_
+
+***
+
+**Specific User Permissions**(n.)
 
 _A system to prevent others from using a certain command. A version of it made by IxNoah can be found [here](https://github.com/toxicscientist/Better-Robotop/blob/master/tools/Specific%20User%20Permissions.yaml)_
+
 ***
-**Yoink**
+**Yoink**(v.)
 
 _To steal(or permanently take with permission) an item of interest_
 
