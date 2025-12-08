@@ -1,5 +1,4 @@
 ### For Beginners:
-- [[Glossary]]
 - [[Troubleshooting]]
 ### For Advanced users
 - [[Command bounties]]
